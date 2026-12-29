@@ -152,7 +152,7 @@ Complete online shopping application featuring product catalog, review blog, car
 ### 📬 Let's Connect
 
 - **Email**: rohitchadda129@gmail.com
-- **Portfolio site**: https://rohit-portfolio-bice.vercel.app/
+- **Portfolio Website**: [RohitPortfolio](https://rohit-portfolio-bice.vercel.app/)
 - **LinkedIn**: [Rohit Chadda](https://www.linkedin.com/in/rohit-chadda-0b4a03335/)  
 - **Instagram**: [@rohitchadda1803](https://www.instagram.com/rohitchadda1803/)
 
